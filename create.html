@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - MatchNaija</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <span class="heart-logo">❤❤</span>
+            <span class="logo-text">MatchNaija</span>
+        </div>
+        <button class="login-btn" onclick="window.location.href='index.html'">
+            🏠 Home
+        </button>
+    </header>
+
+    <!-- Sign Up Section -->
+    <div class="signup-container">
+        <!-- Floating hearts background -->
+        <div class="floating-hearts">
+            <span class="heart">❤️</span>
+            <span class="heart">💕</span>
+            <span class="heart">❤️</span>
+            <span class="heart">💖</span>
+        </div>
+
+        <div class="signup-card">
+            <h1 class="signup-title">Create Your Account</h1>
+            <p class="signup-subtitle">Join thousands finding love in Nigeria</p>
+
+            <form id="signupForm" class="signup-form">
+                <!-- First Name -->
+                <div class="form-group">
+                    <label for="firstName" class="form-label">First Name</label>
+                    <input type="text" id="firstName" name="firstName" class="form-input"
+                        placeholder="Enter your first name" required>
+                    <span class="error-message" id="firstNameError"></span>
+                </div>
+
+                <!-- Last Name -->
+                <div class="form-group">
+                    <label for="lastName" class="form-label">Last Name</label>
+                    <input type="text" id="lastName" name="lastName" class="form-input"
+                        placeholder="Enter your last name" required>
+                    <span class="error-message" id="lastNameError"></span>
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="signupEmail" class="form-label">Email Address</label>
+                    <input type="email" id="signupEmail" name="email" class="form-input" placeholder="Enter your email"
+                        required>
+                    <span class="error-message" id="signupEmailError"></span>
+                </div>
+
+                <!-- Gender -->
+                <div class="form-group">
+                    <label for="gender" class="form-label">Gender</label>
+                    <select id="gender" name="gender" class="form-input" required>
+                        <option value="">Select your gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <span class="error-message" id="genderError"></span>
+                </div>
+
+                <!-- Password -->
+                <div class="form-group">
+                    <label for="signupPassword" class="form-label">Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="signupPassword" name="password" class="form-input"
+                            placeholder="Create a strong password" required>
+                        <span class="toggle-password"
+                            onclick="toggleSignupPasswordVisibility('signupPassword')">👁️</span>
+                    </div>
+                    <span class="error-message" id="signupPasswordError"></span>
+                    <div class="password-strength">
+                        <div class="strength-bar" id="strengthBar"></div>
+                        <span class="strength-text" id="strengthText"></span>
+                    </div>
+                </div>
+
+                <!-- Confirm Password -->
+                <div class="form-group">
+                    <label for="confirmPassword" class="form-label">Confirm Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="confirmPassword" name="confirmPassword" class="form-input"
+                            placeholder="Confirm your password" required>
+                        <span class="toggle-password"
+                            onclick="toggleSignupPasswordVisibility('confirmPassword')">👁️</span>
+                    </div>
+                    <span class="error-message" id="confirmPasswordError"></span>
+                </div>
+
+                <!-- Terms & Conditions -->
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <span>I agree to the <a href="#" class="terms-link">Terms & Conditions</a></span>
+                    </label>
+                    <span class="error-message" id="termsError"></span>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="signup-submit-btn">
+                    ❤ Create Free Account
+                </button>
+            </form>
+
+            <!-- Sign In Link -->
+            <div class="signin-link">
+                <p>Already have an account?
+                    <a href="login.html" class="signin-anchor">Sign In</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="signup.js"></script>
+</body>
+
+</html>
